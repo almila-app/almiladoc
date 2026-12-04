@@ -16,7 +16,7 @@ image = { version = "=0.25.10", default-features = false, features = ["png", "jp
 oar-ocr-core = { version = "=0.10.2", default-features = false }
 ort = { version = "=2.0.0-rc.13", default-features = false, features = ["std", "load-dynamic", "api-27"] }
 rayon = "=1.12.0"
-sha2 = "=0.11.1"
+sha2 = "=0.11.3"
 thiserror = "=2.0.21"
 tracing = "=0.1.44"
 
